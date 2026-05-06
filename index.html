@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="estilos.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css?family=Tangerine"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div class="w-full flex flex-col h-screen">
+      <header id="haeder" class="flex justify-between w-full bg-[#c3b6a8]">
+        <div class="flex items-center justify-center flex-col pl-1 mt-1.5">
+          <i class="fa-solid fa-cart-arrow-down"></i>
+          <h3 class="text-center">Compras</h3>
+        </div>
+        <div class="flex items-center justify-center flex-col pr-1">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <h3>Buscar</h3>
+        </div>
+      </header>
+      <main id="main" class="flex-1 overflow-y-auto bg-black">
+        <section data-seccion="home" id="nosotros" class="section">
+          <div class="contentGaleria flex items-center justify-center mt-2">
+            <!-- tarjeta de la seccion nosotros -->
+            <div class="card w-80  flex flex-col items-center m-auto border-2 border-amber-300">
+              <img src="img/motoG.png" alt="" class="w-60  m-1 " />
+              <div class="cardBody flex flex-col mt-2">
+                <div data-texto="contado" class="text textContado">
+                  <ul class="text-center text-white">
+                    <li>Cédula</li>
+                    <li>Direccion</li>
+                    <li>Teléfono</li>
+                  </ul>
+                </div>
+                <div data-texto="credito" class="text textCredito hidden">
+                  <ul class="text-center text-white">
+                    <li>Cédula</li>
+                    <li>Direccion</li>
+                    <li>Teléfono</li>
+                    <li>Planilla de servicios básicos</li>
+                  </ul>
+                </div>
+                  <div  class="w-90 flex flex-row justify-around m-auto text-white">
+                   <button data-boton="contado" class="p-2 m-1 btnContado btn border-b-2 border-amber-300">Contado</button>
+                   <button data-boton="credito" class="p-2 m-1 btnCredito btn ">Crédito</button>
+                  </div>
+                </div>
+                <div
+                  class="redes p-3 m-3 w-full flex flex-row justify-around m-auto text-white"
+                >
+                 <button class="w-8 h-8 flex items-center justify-center bg-green-500 text-white rounded-full">
+                    <i class="fa-brands fa-square-whatsapp"></i>
+                 </button>
+                  <button class="w-8 h-8 flex items-center justify-center bg-blue-300 text-white rounded-full"><i class="fa-brands fa-telegram"></i></button>
+                  <button class="w-8 h-8 flex items-center justify-center bg-blue-200 rounded-full">
+                    <i class="fa-brands fa-facebook-messenger"></i>
+                  </button>
+                </div>
+              </div>
+          </div>
+        </section>
+        <section data-seccion="galeria" id="galeria" class="section hidden">
+          <div class="flex items-center justify-center m-auto">
+            <div class="contenedorGaleria flex justify-around m-auto flex-wrap" id="galeria">
+              
+            </div>
+          </div>
+        </section>
+        <section data-seccion="mensajes" id="mensajes" class="section hidden">
+            <div class="flex items-center justify-center m-auto">
+          <h1 class="text-center text-white">seccion mensajes</h1>
+          </div>
+        </section>
+        <section data-seccion="ubicacion" id="ubicacion" class="section hidden">
+            <div class="flex items-center justify-center m-auto">
+            <h1 class="text-center text-white">seccion ubicacion</h1>
+          </div>
+        </section>
+      </main>
+
+      <!-- Menu tipo SPA  -->
+      <footer id="foter" class="w-full h-12 bg-[#c3b6a8] flex justify-around m-auto">
+        
+          <button data-seccion="home" class="btnSeccion w-10 h-10 mt-1 rounded-full bg-amber-100 text-xl"><i class="fa-regular fa-house"></i></button>
+          <button data-seccion = "galeria" class="btnSeccion text-xl w-10 h-10 rounded-full mt-1 "><i class="fa-regular fa-file-image"></i></button>
+          <button data-seccion="mensajes" class="btnSeccion w-10 h-10 rounded-full mt-1 text-xl">  <i class="fa-regular fa-comment-dots"></i></button>
+          <button data-seccion
+          ="ubicacion" class="btnSeccion w-10 h-10 rounded-full mt-1 text-xl"><i class="fa-regular fa-map"></i></button>
+    
+      </footer>
+    </div>
+
+    <script type="text/javascript" src="script.js"></script>
+  </body>
+</html>
